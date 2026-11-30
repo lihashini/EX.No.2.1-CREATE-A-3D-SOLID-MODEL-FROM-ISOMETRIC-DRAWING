@@ -12,65 +12,90 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
 
-   Select Sketch > Create Sketch.
+STEP-1: Open a new sketch
 
- ### STEP-2:  Select the Sketch Plane
+Click Create Sketch in the Create menu.
+<img width="442" height="471" alt="Screenshot 2026-11-30 211916" src="https://github.com/user-attachments/assets/a6a697eb-09cb-4d3d-9b84-23d681fae523" />
 
-   Select the Front (XZ) Plane
+STEP-2: Choose the sketch plane
 
-### STEP-3: Create a Rectangle 
+Pick the Front (XZ) plane.
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+STEP-3: Sketch the main block profile
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+* Choose Rectangle → Center Rectangle.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+* Move the cursor to the origin until it snaps, then click once to fix the centre of the rectangle.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+* Press Tab and key in 100 mm (width) and 60 mm (height); click again to place the rectangle.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+* Click Finish Sketch.
+<img width="673" height="963" alt="WhatsApp Image 2026-11-30 at 7 35 17 PM" src="https://github.com/user-attachments/assets/9dc8017d-2935-4924-a1d9-4d5795be54eb" />
+
+STEP-4: Extrude the block
+
+* Select Extrude and click the rectangle profile.
+
+* Enter 30 mm as the distance and press Enter.
+
+STEP-5: Open a new sketch for the lens
+
+Click Create Sketch again.
+
+STEP-6: Choose the plane for the lens
+
+Pick the front surface of the rectangular block.
+
+STEP-7: Draw the lens circle
+
+* Choose Circle → Center Diameter Circle.
+
+* Click the centre of the front face (the origin).
+
+* Press Tab and enter Ø50 mm (R25), then click to place the circle.
+
+* Click Finish Sketch.
+
+STEP-8: Extrude the lens
+
+* Select Extrude and click the circle profile.
+
+* Enter 20 mm (outward from the front face) and press Enter.
+
+STEP-9: Open a new sketch for the top features
+
+Click Create Sketch once more.
+
+STEP-10: Choose the plane for the top features
+
+Pick the top surface of the rectangular block (100 × 30).
+
+STEP-11: Draw the top profiles
+
+* Draw a 10 × 10 mm square near the left end (about 5 mm from the left and back edges).
+
+* Draw a 30 × 30 mm rectangle at the centre, spanning 35 mm to 65 mm along the length.
+
+* Draw a Ø20 mm circle whose centre is 15 mm from the right edge, at the middle of the 30 mm depth.
+
+* Click Finish Sketch.
+
+STEP-12: Extrude the top features
+
+* Extrude the square and the Ø20 circle by about 5 mm, and the 30 × 30 rectangle by about 10 mm.
+
+* Apply Chamfer (10 mm × 10 mm) to the front top edge of the 30 mm block to form the sloping face seen in the side view (flat top 20 mm, slope 10 mm).
+<img width="617" height="656" alt="screenshot23" src="https://github.com/user-attachments/assets/b0a98f4b-0724-49d6-9bca-ee8e33136e27" />
+
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="1102" height="786" alt="WhatsApp Image 2026-11-30 at 9 07 34 PM" src="https://github.com/user-attachments/assets/582cca50-4a1e-4b24-af8e-2c986b44ca78" />
+
+<img width="597" height="606" alt="Screenshot 2026-11-30 210953" src="https://github.com/user-attachments/assets/afd6c170-f754-4929-8a96-5129af436bf0" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
